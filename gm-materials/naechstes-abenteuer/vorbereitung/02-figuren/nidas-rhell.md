@@ -66,6 +66,7 @@ Nidas kann Emotionen lesen. Im Entzug wird dieses Lesen verzerrt und schmerzhaft
 - Er kann beruhigt werden, wenn jemand ihm zuhört, ohne ihn zu bedrängen.
 - Wenn man ihn beschuldigt oder bedrängt, steigt die Projektion eine Stufe.
 - Klak kennt den Wirkstoff. Nidas kennt den eigenen Körper.
+- Nidas ist ein Opfer des Abhängigkeitsmodells: Das Syndikat liefert das Mittel, die Kolonie arbeitet, der Entzug bindet. Nidas weiß davon nichts.
 
 ## Bild-Prompt für Nano Banana 2.1
 

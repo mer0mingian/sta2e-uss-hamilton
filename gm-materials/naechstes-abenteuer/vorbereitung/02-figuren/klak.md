@@ -10,6 +10,8 @@ Klak ist ein kleiner, gepflegter Ferengi in mittleren Jahren, mit einem freundli
 
 Er ist nicht grausam. Er ist gierig, nervös und bereit zu lügen, solange die Lüge profitabel ist.
 
+**Rolle im Vorläufer-Syndikat:** Klak ist der Buchhalter und Kontaktmann einer kleinen Gruppe, aus der später die Emerald Chain wächst. Siehe [`../01-abenteuer/06-vorstufe-emerald-chain.md`](../01-abenteuer/06-vorstufe-emerald-chain.md).
+
 ## Aussehen
 
 - Ferengi, männlich, ca. 40.

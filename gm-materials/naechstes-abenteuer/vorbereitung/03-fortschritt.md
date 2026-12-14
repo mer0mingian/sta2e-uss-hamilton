@@ -69,3 +69,24 @@ Acclaim muss sofort ausgegeben werden. Optionen:
 ## Was wir daraus für die neue Mission machen
 
 Die neue Mission soll 1–2 negative Einflüsse ermöglichen, ohne jemanden zu bestrafen, der gut spielt. Siehe `01-abenteuer/05-zweiter-handlungsstrang.md`.
+
+## Verugament als eigene Directive
+
+**Directive:** *„Federation Endangered Species Protocols: Schütze die Verugament-Herde vor Ausbeutung, Verletzung und Gefangennahme."*
+
+Das ist eine zusätzliche Mission Directive, solange die Herde anwesend ist. Sie gilt für alle Sternenflotten-Angehörigen.
+
+**Zusätzliche Reputationsfragen für diese Mission:**
+
+Positiv:
+- Hast du die Verugament-Herde geschützt oder ihre Verletzung verhindert?
+- Hast du ein gefährdetes Lebewesen gerettet, ohne es zu benutzen?
+
+Negativ:
+- Hast du ein Verugament gefangen, verletzt oder getötet?
+- Hast du die Herde für deinen eigenen Zweck instrumentalisiert?
+- Hast du zugelassen, dass jemand anderes die Herde gefährdet?
+
+**Zählung:** Eine positive Antwort zählt wie jede andere. Eine negative Antwort erhöht die Difficulty des Reputationswurfs um 1. Wenn Jaela das Tier an Kalem gibt, ist das keine automatische negative Antwort, wenn sie es anschließend befreit. Wenn sie es ihm endgültig überlässt, zählt „instrumentalisiert".
+
+**Tipp:** Die Directive darf in Konflikt mit „Rette Kalem" geraten. Genau das macht die Entscheidung interessant.

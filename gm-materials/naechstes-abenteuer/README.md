@@ -2,31 +2,30 @@
 
 **Status:** Vorbereitung. Noch keine fertigen Spielmaterialien.
 
-## Struktur
+## Prinzip
+
+Am Tisch sind höchstens zwei Dateien offen. Alles andere ist Vorbereitung und bleibt zu.
+
+## Am Tisch
+
+| Datei | Inhalt |
+|---|---|
+| [`am-tisch/01-leitfaden.md`](am-tisch/01-leitfaden.md) | Kurzüberblick, Zeitstrahl, neun Szenen, Strang B, Hinweisbank |
+| [`am-tisch/02-nachschlagewerk.md`](am-tisch/02-nachschlagewerk.md) | NPC-Werte, Halluzinationen, Erinnerungen, Aufgaben, Verugament |
+
+## Vorbereitung
 
 | Ordner / Datei | Inhalt |
 |---|---|
-| [`00-planung.md`](00-planung.md) | Entscheidungen, offene Merkposten, Stand |
-| [`01-abenteuer/`](01-abenteuer/) | Plot, Zeitstrahl, Szenen, Halluzinationen, zweiter Handlungsstrang |
-| [`02-figuren/`](02-figuren/) | Spielerfiguren, NPCs, Dossiers, persönliche Erinnerungen |
-| [`03-fortschritt.md`](03-fortschritt.md) | Milestones und Reputation |
-| [`04-hilfen/`](04-hilfen/) | Regeln, Passagier-CSV, Bilder, Verschmelzungsszene |
-| [`05-quellen/`](05-quellen/) | Hintergrund-PDFs und die Shield-of-Tomorrow-Zusammenfassung |
+| [`vorbereitung/00-planung.md`](vorbereitung/00-planung.md) | Entscheidungen und offene Punkte |
+| [`vorbereitung/01-abenteuer/`](vorbereitung/01-abenteuer/) | Ausführliche Plot-, Szenen- und Strang-Dateien |
+| [`vorbereitung/02-figuren/`](vorbereitung/02-figuren/) | Charakterdateien, Dossiers, Erinnerungen, Schiffsblatt |
+| [`vorbereitung/03-fortschritt.md`](vorbereitung/03-fortschritt.md) | Milestones und Reputation |
+| [`vorbereitung/04-hilfen/`](vorbereitung/04-hilfen/) | Passagier-CSV, Bilder, Detailregeln |
+| [`vorbereitung/05-quellen/`](vorbereitung/05-quellen/) | Hintergrund-PDFs und Shield-of-Tomorrow-Zusammenfassung |
 
-## Lese-Reihenfolge
+## Lesereihenfolge
 
-1. [`00-planung.md`](00-planung.md)
-2. [`01-abenteuer/00-plot-und-zeitstrahl.md`](01-abenteuer/00-plot-und-zeitstrahl.md)
-3. [`01-abenteuer/01-szenen-3x3.md`](01-abenteuer/01-szenen-3x3.md)
-4. [`02-figuren/02-dossiers.md`](02-figuren/02-dossiers.md)
-5. [`04-hilfen/szene-gedankenverschmelzung.md`](04-hilfen/szene-gedankenverschmelzung.md)
-
-## Wichtige Einzeldateien
-
-- Halluzinationen: [`01-abenteuer/04-halluzinationen.md`](01-abenteuer/04-halluzinationen.md)
-- Zweiter Handlungsstrang: [`01-abenteuer/05-zweiter-handlungsstrang.md`](01-abenteuer/05-zweiter-handlungsstrang.md)
-- Nidas Rhell: [`02-figuren/nidas-rhell.md`](02-figuren/nidas-rhell.md)
-- Klak: [`02-figuren/klak.md`](02-figuren/klak.md)
-- Erinnerungen: [`02-figuren/erinnerungen.md`](02-figuren/erinnerungen.md)
-- Verugament: [`04-hilfen/verugament.md`](04-hilfen/verugament.md)
-- Passagiere: [`04-hilfen/passagiere-jateran-3.csv`](04-hilfen/passagiere-jateran-3.csv)
+1. [`vorbereitung/00-planung.md`](vorbereitung/00-planung.md)
+2. [`am-tisch/01-leitfaden.md`](am-tisch/01-leitfaden.md)
+3. [`am-tisch/02-nachschlagewerk.md`](am-tisch/02-nachschlagewerk.md)

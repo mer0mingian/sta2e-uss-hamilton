@@ -26,6 +26,8 @@
 - Nidas verweigert die Untersuchung und nennt es „nur Müdigkeit“.
 - Ein Kind der Evakuierten läuft weinend durch die Messe.
 
+**Strang B:** Kurze Subraum-Nachricht von Jaelas Bruder. Jaela erwähnt sie beiläufig im Offiziersgespräch.
+
 **Übergang:** In der Nacht sehen der erste Zeuge den Targ.
 
 ---
@@ -48,6 +50,8 @@
 - Iral kollabiert kurz.
 - Die Crew sieht Nidas in zwei Quartieren gleichzeitig.
 - Ein Zeuge beschuldigt einen anderen Passagier, er sei „plötzlich woanders“ gewesen.
+
+**Strang B:** Kalems kleines bajoranisches Shuttle dockt an. Kurzes Treffen in der Lounge. Er ist belastet, öffnet sich nicht und sagt, er fliegt morgen weiter. Gespür + Kommando (2), um das zu bemerken.
 
 **Übergang:** Ein Alarm aus dem Maschinenraum.
 
@@ -94,6 +98,7 @@
 - Die Gruppe wird getrennt.
 - Sie landet wieder am Ausgangspunkt.
 - Eine Tür öffnet sich in eine Erinnerung (`../02-figuren/erinnerungen.md`).
+- Kalems Shuttle liegt noch im Sektor, obwohl er gehen wollte.
 
 ---
 
@@ -174,10 +179,12 @@
 - **Kalem (SL):** Wagemut + Flugkontrolle – ein Verugament betäuben und wegschaffen.
 - **Söldner (SL):** Schiffe der Raider, Kampfhandlungen.
 
+**Strang-B-Kern:** Kalem betäubt ein Verugament und will es auf sein Shuttle bringen. Jaela erwischt ihn. Er gesteht die Schulden bei Gral und dass Gral Jaela als Kollaborateurin outen kann. Jaela muss sichtbar wählen: ihm das Verugament geben oder es befreien. Beide Optionen haben Folgen.
+
 **Komplikationen:**
 - Raider treffen die Herde.
-- Kalem versucht, ein Tier zu fangen.
 - Ein Hüllenbruch oder Transporterausfall.
+- Gral funkt dazwischen und bietet einen Handel an.
 - Jaela muss eine Mission Directive in Frage stellen, um ihren Bruder zu retten.
 
 ---
@@ -193,6 +200,8 @@
 - **Malax:** Gespür + Kommando (2) – Daniels zuhören und die Bedeutung einordnen.
 - **Jaela:** Ausstrahlung + Kommando (2) – mit Kalem sprechen.
 - **T'Muk:** Technik + Konzentration (2) – Nidas' Lebenszeichen stabilisieren.
+
+**Strang-B-Abschluss:** Kalem lässt das Tier frei, egal wie Jaela sich entschieden hat. Jaela vergibt nicht sofort, gibt ihm aber einen Weg zurück.
 
 **Komplikationen:**
 - Nidas bleibt fragil; die Heilung braucht eine zweite Runde.

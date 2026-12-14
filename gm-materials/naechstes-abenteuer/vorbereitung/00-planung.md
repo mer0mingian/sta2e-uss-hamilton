@@ -21,3 +21,4 @@
 - **Bilder:** `04-hilfen/bilder/`; `04-hilfen/verugament.md` bettet sie ein.
 - **Nidas Rhell:** Ende 30, ohne alten Ring.
 - **Gedankenverschmelzung:** Szene in `04-hilfen/szene-gedankenverschmelzung.md`.
+- **Syndikat-Vorstufe:** Abhängigkeitsmodell statt Eroberung. Klak ist Mitglied, Gral und Chara sind Feldagenten. Details in `01-abenteuer/06-vorstufe-emerald-chain.md`.

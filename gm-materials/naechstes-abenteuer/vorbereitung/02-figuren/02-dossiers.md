@@ -10,13 +10,16 @@
 | [`yorin-jaela.md`](yorin-jaela.md) | Commander Yorin Jaela (PC) |
 | [`tmuk.md`](tmuk.md) | Lt. Commander T'Muk (PC) |
 | [`tlaar.md`](tlaar.md) | Dr. T'Laar (PC) |
-| [`../../ship-and-crew/uss-hamilton-overview.md`](../../ship-and-crew/uss-hamilton-overview.md) | USS Hamilton, Schiffsüberblick |
+| [`../../../ship-and-crew/uss-hamilton-overview.md`](../../../ship-and-crew/uss-hamilton-overview.md) | USS Hamilton, Schiffsüberblick |
+| [`uss-hamilton-schiffsblatt.pdf`](uss-hamilton-schiffsblatt.pdf) | USS Hamilton, Schiffsblatt (PDF) |
 
 ---
 
 # Neue NSCs
 
 ## Ivena zh'Tarel
+
+**Details:** [`ivena-zhtarel.md`](ivena-zhtarel.md)
 
 **Rolle:** Föderations-Verbindungsbeauftragte der Kolonie Jateran III (Andorianerin)
 **Kategorie:** Notable NPC
@@ -31,6 +34,11 @@
 **Name:** Andorianisch: persönlicher Name zuerst, Clan mit Geschlechtspräfix „zh“ für Frauen. „Ivena zh'Tarel“ = Ivena vom Clan der Tarel.
 
 ---
+
+## Dr. Zenn Iral
+
+**Details:** [`zenn-iral.md`](zenn-iral.md)
+Betazoid, Medical Officer / Counselor. Früh stärker betroffen, Assistenz der Verschmelzung, greift T'Muk an.
 
 ## Yorin Kalem
 
@@ -55,6 +63,7 @@ Kalem wurde während der Besatzung geboren und war zu klein, um zu verstehen, wa
 ## Söldner: Gral und Chara zh'Vot
 
 **Rolle:** Auftraggeber von Kalem, wiederkehrende Antagonisten
+**Zugehörigkeit:** Feldagenten der Vorstufe der Emerald Chain. Siehe [`../01-abenteuer/06-vorstufe-emerald-chain.md`](../01-abenteuer/06-vorstufe-emerald-chain.md).
 
 ### Gral
 - **Spezies:** Orioner, männlich
@@ -75,5 +84,14 @@ Kalem wurde während der Besatzung geboren und war zu klein, um zu verstehen, wa
 - **Attributes:** Control 10, Daring 10, Fitness 10, Insight 8, Presence 8, Reason 8
 - **Departments:** Command 2, Conn 2, Engineering 2, Medicine 1, Science 1, Security 3
 - **Personal Threat:** 4
+
+### Raider-Schiff (Basis: Runabout, Scale 2)
+
+- **Traits:** Light Starship, Small Craft, Raider, Armed
+- **Shields:** 12 (10 + 2 durch Combat-Mission-Modul)
+- **Systems:** Comms 09, Engines 07, Structure 07, Computers 08, Sensors 07, Weapons 07
+- **Departments:** Command 1, Conn 2, Engineering 1, Medicine 0, Science 1, Security 2
+- **Weapons:** Phaser Banks (Energy, Medium, Damage 5, Versatile 2) · Micro-Torpedoes (Torpedo, Long, Damage 4, High Yield)
+- **Grundlage:** Runabout-Werte aus `sta2ecore_ch05.md`, ergänzt um das Combat-Mission-Modul (+1 Schaden, +2 Schilde).
 
 **Emerald-Chain-Hinweis:** Ein Frachtvertrag oder Logo der beiden zeigt eine Kette aus grünen Segmenten und den Satz „Fracht findet ihren Weg“. Kein Name der Emerald Chain fällt. Die beiden sollen wiederkehren.
