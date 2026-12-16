@@ -9,46 +9,46 @@ ID,Name,Spezies,Geschlecht,Alter,Geburtsort,Jahre_auf_Jateran_III,Beruf,Notiz
 8,Nala Kir,Menschlich,w,26,Erde (Nairobi),2,Replikator-Technikerin,Jung; erfindet Ausreden
 9,Vonn,Denobulanisch,m,57,Denobula,7,Sanitäter,Redet viel; beruhigt
 10,Tesh Ar,Saurianisch,m,33,Sauria,5,Schürfer,Still; stark
-11,Passagier 11,Menschlich,m,58,Erde (Berlin),10,Schichtleiter Mine,Ruhig; kennt die Stollen
-12,Passagier 12,Menschlich,w,42,Erde (Lima),7,Botanikerin,Pflegt das Gewächshaus
-13,Passagier 13,Bajoranisch,w,19,Bajor,1,Aushilfe,Nervös; sucht Anschluss
-14,Passagier 14,Vulkanisch,w,63,Vulkan,10,Architektin,Präzise; wenig Geduld
-15,Passagier 15,Tellarit,w,36,Tellar Prime,6,Reaktor-Technikerin,Streitbar; kompetent
-16,Passagier 16,Menschlich,m,8,Jateran III,8,Kind,Geboren auf der Kolonie
-17,Passagier 17,Menschlich,w,31,Erde (New York),4,Logistikerin,Kennt die Frachtlisten
-18,Passagier 18,Andorianisch,m,47,Andor,9,Sicherheitschef der Kolonie,Diszipliniert; erschöpft
-19,Passagier 19,Betazoid,w,52,Betazed,5,Lehrerin,Einfühlsam; überfordert
-20,Passagier 20,Trill,m,40,Trill,3,Geologe,Neugierig; sorglos
-21,Passagier 21,Menschlich,m,22,Erde (Kapstadt),2,Frachtarbeiter,Kräftig; schweigsam
-22,Passagier 22,Bolianisch,w,29,Bolarus,4,Köchin,Redselig; mütterlich
-23,Passagier 23,Menschlich,w,66,Erde (Dublin),10,Ärztin im Ruhestand,Klug; langsam
-24,Passagier 24,Saurianisch,w,38,Sauria,7,Laborantin,Sachlich; vorsichtig
-25,Passagier 25,Menschlich,m,12,Jateran III,9,Kind,Frech; hat Angst
-26,Passagier 26,Denobulanisch,w,44,Denobula,6,Psychologin,Ruht in sich; beobachtet
-27,Passagier 27,Menschlich,m,35,Erde (München),5,Ingenieur,Pragmatisch; müde
-28,Passagier 28,Vulkanisch,m,71,Vulkan,10,Mineraloge,Alt; zäh
-29,Passagier 29,Menschlich,w,24,Erde (Osaka),3,Pilotin,Selbstsicher; jung
-30,Passagier 30,Bajoranisch,m,49,Bajor,8,Koch,Warmherzig; laut
-31,Passagier 31,Menschlich,w,45,Erde (Toronto),9,Schulleiterin,Organisiert; streng
-32,Passagier 32,Andorianisch,w,27,Andor,2,Medizintechnikerin,Ehrgeizig; schüchtern
-33,Passagier 33,Menschlich,m,54,Erde (Sydney),10,Bergbauingenieur,Kennt die Bewässerung
-34,Passagier 34,Trill,w,33,Trill,4,Sicherheit,Wachsam; fair
-35,Passagier 35,Menschlich,m,19,Jateran III,10,Student,Verträumt; hilfsbereit
-36,Passagier 36,Tellarit,m,60,Tellar Prime,10,Vorarbeiter,Hart; gerecht
-37,Passagier 37,Menschlich,w,39,Erde (Buenos Aires),7,Ärztin,Überlastet; ehrlich
-38,Passagier 38,Bolianisch,m,51,Bolarus,8,Buchhalter,Ängstlich; genau
-39,Passagier 39,Menschlich,w,5,Jateran III,5,Kind,Still; klammert
-40,Passagier 40,Vulkanisch,w,35,Vulkan,3,Wissenschaftlerin,Skeptisch; präzise
-41,Passagier 41,Menschlich,m,43,Erde (Reykjavik),6,Replikator-Techniker,Erfindungsreich; müde
-42,Passagier 42,Betazoid,m,61,Betazed,9,Gärtner,Gelassen; alt
-43,Passagier 43,Menschlich,w,28,Erde (Neu-Delhi),2,Laborantin,Neugierig; ängstlich
-44,Passagier 44,Andorianisch,m,21,Andor,1,Aushilfe,Jung; ungestüm
-45,Passagier 45,Menschlich,m,57,Erde (Kiew),10,Sicherheitsmann,Misstrauisch; loyal
-46,Passagier 46,Saurianisch,m,46,Sauria,9,Koch,Ruhig; scharfsinnig
-47,Passagier 47,Menschlich,w,33,Erde (Seattle),4,Lehrerin,Freundlich; erschöpft
-48,Passagier 48,Trill,m,25,Trill,2,Techniker,Flink; überfordert
-49,Passagier 49,Menschlich,w,70,Erde (Kapstadt),10,Großmutter,Weise; zerbrechlich
-50,Passagier 50,Denobulanisch,m,48,Denobula,7,Pilot,Redselig; furchtlos
-51,Passagier 51,Menschlich,m,15,Jateran III,10,Jugendlicher,Wütend; verletzt
-52,Passagier 52,Vulkanisch,m,30,Vulkan,2,Logistiker,Kühl; effizient
-53,Passagier 53,Menschlich,w,41,Erde (Paris),6,Kommunikationsoffizierin der Kolonie,Wach; klug
+11,Gerrit Bohr,Menschlich,m,58,Erde (Berlin),10,Schichtleiter Mine,Ruhig; kennt die Stollen
+12,Lian Vorr,Efrosianisch,w,42,Efros,7,Botanikerin,Pflegt das Gewächshaus
+13,Kela Bari,Bajoranisch,w,19,Bajor,1,Aushilfe,Nervös; sucht Anschluss
+14,T'Vel,Vulkanisch,w,63,Vulkan,10,Architektin,Präzise; wenig Geduld
+15,Dorg Thrask,Tellarit,w,36,Tellar Prime,6,Reaktor-Technikerin,Streitbar; kompetent
+16,Jonas Keller,Menschlich,m,8,Jateran III,8,Kind,Geboren auf der Kolonie
+17,Amara Osei,Menschlich,w,31,Erde (Accra),4,Logistikerin,Kennt die Frachtlisten
+18,Thral ch'Vorek,Andorianisch,m,47,Andor,9,Sicherheitschef der Kolonie,Diszipliniert; erschöpft
+19,Sabe Lohen,Betazoid,w,52,Betazed,5,Lehrerin,Einfühlsam; überfordert
+20,Rill Gant,Trill,m,40,Trill,3,Geologe,Neugierig; sorglos
+21,Loj Tarr,Coridanitisch,m,22,Coridan,2,Frachtarbeiter,Kräftig; schweigsam
+22,Nola,Bolianisch,w,29,Bolarus,4,Köchin,Redselig; mütterlich
+23,Dala,Lurianisch,w,66,Luria,10,Ärztin im Ruhestand,Klug; langsam
+24,Sesh Ra,Saurianisch,w,38,Sauria,7,Laborantin,Sachlich; vorsichtig
+25,Timo Lindt,Menschlich,m,12,Jateran III,9,Kind,Frech; hat Angst
+26,Mirax,Denobulanisch,w,44,Denobula,6,Psychologin,Ruht in sich; beobachtet
+27,Jaresh Tollo,Grazeritisch,m,35,Grazer,5,Ingenieur,Pragmatisch; müde
+28,S'Tol,Vulkanisch,m,71,Vulkan,10,Mineraloge,Alt; zäh
+29,Yuki Sato,Menschlich,w,24,Erde (Osaka),3,Pilotin,Selbstsicher; jung
+30,Ten Naren,Bajoranisch,m,49,Bajor,8,Koch,Warmherzig; laut
+31,Margit Hale,Menschlich,w,45,Erde (Toronto),9,Schulleiterin,Organisiert; streng
+32,Shala zh'Kerr,Andorianisch,w,27,Andor,2,Medizintechnikerin,Ehrgeizig; schüchtern
+33,Naveh,Deltanisch,w,54,Delta IV,10,Bergbauingenieurin,Kennt die Bewässerung
+34,Lirren,Trill,w,33,Trill,4,Sicherheit,Wachsam; fair
+35,Isak Nyman,Menschlich,m,19,Jateran III,10,Student,Verträumt; hilfsbereit
+36,Brok Hal,Tellarit,m,60,Tellar Prime,10,Vorarbeiter,Hart; gerecht
+37,Sofia Reyes,Menschlich,w,39,Erde (Buenos Aires),7,Ärztin,Überlastet; ehrlich
+38,Golo,Bolianisch,m,51,Bolarus,8,Buchhalter,Ängstlich; genau
+39,Mina Kel,Menschlich,w,5,Jateran III,5,Kind,Still; klammert
+40,Surak,Vulkanisch,w,35,Vulkan,3,Wissenschaftlerin,Skeptisch; präzise
+41,Canar Vex,Haliianisch,m,43,Halia,6,Replikator-Techniker,Erfindungsreich; müde
+42,Toran Bex,Betazoid,m,61,Betazed,9,Gärtner,Gelassen; alt
+43,Priya Nand,Menschlich,w,28,Erde (Chennai),2,Laborantin,Neugierig; ängstlich
+44,Kethe ch'Ran,Andorianisch,m,21,Andor,1,Aushilfe,Jung; ungestüm
+45,Gresh Aldo,Ktarianisch,m,57,Ktaris,10,Sicherheitsmann,Misstrauisch; loyal
+46,Tak,Saurianisch,m,46,Sauria,9,Koch,Ruhig; scharfsinnig
+47,Orem Sar,Napeanisch,w,33,Napea,4,Lehrerin,Freundlich; erschöpft
+48,Ron Setek,Trill,m,25,Trill,2,Techniker,Flink; überfordert
+49,Alma Weber,Menschlich,w,70,Erde (Wien),10,Großmutter,Weise; zerbrechlich
+50,Lom,Benzitisch,m,48,Benzar,7,Pilot,Redselig; furchtlos
+51,Jeran Vix,Menschlich,m,15,Jateran III,10,Jugendlicher,Wütend; verletzt
+52,Sotara,Rigelianisch,m,30,Rigel,2,Logistiker,Kühl; effizient
+53,Asha Dorr,Menschlich,w,41,Erde (Paris),6,Kommunikationsoffizierin der Kolonie,Wach; klug
